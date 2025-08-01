@@ -1,0 +1,21 @@
+#include <iostream>
+#include <cstdio>
+#include <bits/stdc++.h>
+
+using namespace std;
+
+bool isEven(int n){
+    return n%2 == 0;
+}
+int main(){
+    int n;
+    printf("Enter a number to check: ");
+    cin >> n;
+    if(isEven(n)){
+        printf("The number is even!");
+    }
+    else{
+        printf("The number is odd");
+    }
+    return 0;
+}
